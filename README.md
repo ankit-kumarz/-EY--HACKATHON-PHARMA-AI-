@@ -1,7 +1,7 @@
 # PharmaCopilot – Agentic AI Research Co-Pilot
 ## Production-Grade Super Agent System for Pharmaceutical R&D
 
-**"Accelerate drug discovery and repurposing from months to minutes using TRUE Agentic AI"**
+**"Accelerate drug discovery and repurposing from months to minutes using TRUE Agentic AI"** 
 
 ---
 
