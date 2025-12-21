@@ -30,10 +30,10 @@
 
 ---
 
-## 📦 TECH STACK
+## 📦 TECH STACK 
 
 | Layer | Technology |
-|-------|-----------|
+|-------|-----------| 
 | **Frontend** | React 18 + TypeScript + Tailwind CSS + Chart.js |
 | **Backend** | Python FastAPI + Async/Await |
 | **Orchestration** | Super Agent with Intent Classification & Task Planning |
